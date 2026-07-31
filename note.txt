@@ -1,0 +1,97 @@
+# Dependencies — full rice setup
+
+## Compositors (pick what you use)
+- mango (AUR/community — dwl-based, tag/window management)
+- niri (official repos — scrolling-tiling)
+- hyprland (official repos) — using native `hyprland.lua` config (0.55+)
+- xwayland-satellite (AUR) — required by niri only, for X11 apps like Brave
+
+## Bar / shell
+- waybar (official repos)
+- quickshell (AUR: `quickshell-git` or similar) — powers: main bar widget,
+  notifications daemon, music-widget, capture-widget, hyprquickpaper
+- jq — used by mango-tags.sh / mango-kblayout.sh (waybar scripts)
+- brightnessctl — waybar brightness module
+
+## Terminals
+- kitty
+- foot
+
+## Notifications
+- Quickshell notifications shell (replaces mako — don't run both, they fight
+  over the same DBus name)
+
+## Wallpaper / theming pipeline
+- awww (AUR) — wallpaper daemon (swww-like)
+- python-pywal (`wal`) — color generation from wallpaper
+- imagemagick — pywal's color extraction backend
+
+## Lock screen / session
+- hyprlock
+- wlogout
+
+## Audio
+- pipewire, pipewire-pulse, wireplumber
+- playerctl
+- cava — audio visualizer (used standalone, in hyprlock, and in music-widget)
+
+## Music player
+- kew — **build from source with `make USE_DBUS=1`**, the pacman/AUR binary
+  package ships without D-Bus/notification support
+  - deps: pkg-config, faad2, taglib, fftw, git, gcc, make, chafa, glib2,
+    opus, opusfile, libvorbis, libogg, dbus
+- python: `syncedlyrics` (pip, for lyrics-sync.py) — plus stdlib only
+  otherwise (unicodedata, json, subprocess, etc. — no extra pip deps there)
+
+## Screenshots / screen recording
+- grim, slurp, wl-clipboard
+- gpu-screen-recorder (AUR)
+- libva-nvidia-driver (official repos) — VAAPI bridge for NVIDIA GPU encoding
+- nvidia-580xx-dkms, nvidia-580xx-utils, lib32-nvidia-580xx-utils (AUR) —
+  **legacy driver required specifically for Pascal-era GPUs like the
+  GTX 1050 Ti**, since driver 590+ dropped support for that generation.
+  Needs matching kernel headers (e.g. `linux-cachyos-headers` if on CachyOS)
+  and the `multilib` repo enabled for the lib32 package.
+
+## Neovim
+- neovim
+- lazy.nvim (bootstraps itself, no separate package)
+- Plugins (auto-installed by lazy.nvim on first launch): nvim-tree.lua,
+  telescope.nvim + plenary.nvim, nvim-colorizer.lua, alpha-nvim +
+  nvim-web-devicons, mason.nvim, mason-lspconfig.nvim, nvim-lspconfig,
+  nvim-cmp + cmp-nvim-lsp + cmp-buffer + cmp-path, LuaSnip + cmp_luasnip
+
+## Cursor
+- bibata-cursor-theme-bin (AUR)
+
+## Icon themes (pick one, all AUR except where noted)
+- papirus-icon-theme (official repos)
+- tela-icon-theme-git / qogir-icon-theme / zafiro-icon-theme-git /
+  colloid-icon-theme-git
+
+## Image viewer
+- swayimg
+- gvfs, gvfs-mtp, mtpfs — Android MTP support in Nautilus
+- usbmuxd, libimobiledevice, gvfs-afc — iPhone support in Nautilus
+
+## Spotify theming
+- spotify (official/AUR depending on distro)
+- spicetify-cli (AUR) — needs `spicetify backup apply` run once already,
+  which you had from before (Marketplace extension)
+
+## Shell / prompt
+- starship
+- zsh (assumed, since `~/.cache/wal/sequences` is sourced from `.zshrc`)
+
+## Terminal clock/calendar
+- tty-clock (official repos) — live digital clock
+- `cal`/`ncal` — already part of util-linux, no install needed
+
+## Bluetooth (optional, only if you want it back in the bar)
+- bluez, bluez-utils
+
+---
+
+None of this replaces `~/dotfiles/install.sh packages`, which has the
+condensed pacman/yay command block — this file is the annotated version
+explaining *why* each piece is there.

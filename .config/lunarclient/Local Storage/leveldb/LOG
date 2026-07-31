@@ -1,0 +1,9 @@
+2026/07/29-14:04:33.240 f1a88 Reusing MANIFEST /home/isaak/.config/lunarclient/Local Storage/leveldb/MANIFEST-000001
+2026/07/29-14:04:33.273 f1a88 Recovering log #39
+2026/07/29-14:04:33.274 f1a88 Reusing old log /home/isaak/.config/lunarclient/Local Storage/leveldb/000039.log 
+2026/07/29-14:05:33.279 f1a88 Level-0 table #43: started
+2026/07/29-14:05:33.291 f1a88 Level-0 table #43: 44003 bytes OK
+2026/07/29-14:05:33.294 f1a88 Delete type=0 #39
+2026/07/29-14:06:36.100 f1a88 Level-0 table #45: started
+2026/07/29-14:06:36.158 f1a88 Level-0 table #45: 41589 bytes OK
+2026/07/29-14:06:36.160 f1a88 Delete type=0 #42

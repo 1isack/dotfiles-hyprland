@@ -1,0 +1,10 @@
+
+[Default Applications]
+x-scheme-handler/lunarclient=lunarclient.desktop
+x-scheme-handler/discord-671636579701358592=lunarclient.desktop
+image/png=swayimg.desktop
+image/jpeg=swayimg.desktop
+image/webp=swayimg.desktop
+image/gif.=swayimg.desktop
+x-scheme-handler/discord=vesktop.desktop
+inode/directory=thunar.desktop

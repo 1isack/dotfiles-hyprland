@@ -1,0 +1,7 @@
+.config/discord/
+.config/discord-canary/
+.config/spicetify/CustomApps/
+.cache/
+*.zip
+*.tar.gz
+*.node

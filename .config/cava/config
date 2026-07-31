@@ -1,0 +1,20 @@
+[general]
+framerate = 60
+autosens = 1
+bar_spacing = 0
+[input]
+method = pipewire
+source = auto
+[output]
+method = ncurses
+channels = stereo
+[color]
+gradient = 1
+gradient_color_1 = '#7E8280'
+gradient_color_2 = '#7E8280'
+#gradient_color_3 = '#BAC0C6'
+#gradient_color_4 = '#dfe0e3'
+#gradient_color_5 = '#dfe0e3'
+[smoothing]
+noise_reduction = 55
+monstercat = 1

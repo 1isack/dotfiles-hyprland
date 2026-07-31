@@ -1,0 +1,21 @@
+2026/07/22-15:35:21.707 1fde4 Reusing MANIFEST /home/isaak/.config/lunarclient/Local Storage/leveldb/MANIFEST-000001
+2026/07/22-15:35:21.743 1fde4 Recovering log #31
+2026/07/22-15:35:21.744 1fde4 Reusing old log /home/isaak/.config/lunarclient/Local Storage/leveldb/000031.log 
+2026/07/22-15:35:34.288 1ff2c Level-0 table #35: started
+2026/07/22-15:35:34.295 1ff2c Level-0 table #35: 69218 bytes OK
+2026/07/22-15:35:34.299 1ff2c Delete type=0 #31
+2026/07/22-15:36:21.749 1fde4 Level-0 table #37: started
+2026/07/22-15:36:21.759 1fde4 Level-0 table #37: 42378 bytes OK
+2026/07/22-15:36:21.760 1fde4 Delete type=0 #34
+2026/07/22-15:36:21.760 1fde4 Compacting 4@0 + 1@1 files
+2026/07/22-15:36:21.764 1fde4 Generated table #38@0: 96 keys, 107024 bytes
+2026/07/22-15:36:21.764 1fde4 Compacted 4@0 + 1@1 files => 107024 bytes
+2026/07/22-15:36:21.765 1fde4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/07/22-15:36:21.766 1fde4 Delete type=2 #32
+2026/07/22-15:36:21.766 1fde4 Delete type=2 #29
+2026/07/22-15:36:21.766 1fde4 Delete type=2 #35
+2026/07/22-15:36:21.766 1fde4 Delete type=2 #37
+2026/07/22-15:36:21.766 1fde4 Delete type=2 #27
+2026/07/22-15:51:08.760 1ff2c Level-0 table #40: started
+2026/07/22-15:51:08.771 1ff2c Level-0 table #40: 36748 bytes OK
+2026/07/22-15:51:08.773 1ff2c Delete type=0 #36

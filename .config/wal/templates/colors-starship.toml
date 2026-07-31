@@ -1,0 +1,19 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = "$directory$git_branch$character"
+
+[directory]
+style = "bold {color4}"
+truncation_length = 3
+truncate_to_repo = true
+format = "[$path]($style) "
+
+[git_branch]
+style = "{color6}"
+format = "[$symbol$branch]($style) "
+symbol = " "
+
+[character]
+success_symbol = "[❯](bold {color4})"
+error_symbol = "[❯](bold {color1})"
+vimcmd_symbol = "[❮](bold {color8})"

@@ -1,0 +1,32 @@
+servers:
+- name: Home Server
+  password: '181421'
+  url: http://192.168.0.5:8096
+  username: isak
+
+# BEGIN PYWAL THEME
+themes:
+  - name: "Pywal"
+    base: "Tinted Dark"
+    background: "#0F1708"
+    foreground: "#dfe0e3"
+    foreground_secondary: "#dfe0e3"
+    foreground_dim: "#9c9c9e"
+    foreground_disabled: "#9c9c9e"
+    section_title: "#7E8280"
+    accent: "#7E8280"
+    border: "#9c9c9e"
+    border_focused: "#7E8280"
+    selected_active_background: "#7E8280"
+    selected_active_foreground: "#0F1708"
+    selected_inactive_background: "#0F1708"
+    selected_inactive_foreground: "#dfe0e3"
+    scrollbar_thumb: "#7E8280"
+    scrollbar_track: "#0F1708"
+    progress_fill: "#7E8280"
+    progress_track: "#0F1708"
+    tab_active_foreground: "#7E8280"
+    tab_inactive_foreground: "#9c9c9e"
+    album_header_background: "#0F1708"
+    album_header_foreground: "#dfe0e3"
+# END PYWAL THEME
